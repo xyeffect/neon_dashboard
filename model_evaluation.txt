@@ -1,0 +1,8 @@
+Model: Ridge
+CV MAE:  1.17 students per CA
+CV R²:   0.858
+
+Per-tier evaluation (in-sample):
+  High     n=28  MAE=2.09  RMSE=3.0  R2=0.82
+  Medium   n=79  MAE=1.14  RMSE=2.04  R2=0.899
+  Low      n=389  MAE=1.09  RMSE=2.05  R2=0.864
